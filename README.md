@@ -52,6 +52,20 @@ downloads the newest version:
 
 Updates: install a newer APK the same way, right over the old one. Your settings are kept.
 
+### If Play Protect blocks it
+
+Google blocks any downloaded app that asks for notification access, even your own. The message says
+something like "App blocked to protect your device… can request access to sensitive data" and only has an
+**OK** button. This happens before Google has looked at what the app does. To install it anyway:
+
+1. Open the **Play Store**, tap your profile picture (top right), then **Play Protect**.
+2. Tap the **⚙ gear** (top right) and switch off **Scan apps with Play Protect**. Confirm with **Turn off**.
+3. Open the APK again from **File Manager → Downloads** and install it.
+4. Go back to the same Play Protect screen and switch scanning **on** again.
+
+You need to do this again for each update. If the message has a **More details** link instead, tap it,
+then **Install anyway**. You don't need to switch anything off.
+
 ## First launch
 
 The app opens a **Phone setup** checklist. Do every step. The important ones:
